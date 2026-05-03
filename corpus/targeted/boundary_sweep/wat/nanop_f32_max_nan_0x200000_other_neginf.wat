@@ -1,0 +1,8 @@
+(module
+  (func (export "f") (result i32)
+    f32.const nan:0x200000
+    f32.const -inf
+    f32.max
+    i32.reinterpret_f32
+  )
+)

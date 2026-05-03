@@ -1,0 +1,23 @@
+{
+    "corpus/public/examples/wasm/add.wasm":  {
+                                                 "export":  "add",
+                                                 "args":  [
+                                                              1,
+                                                              2
+                                                          ]
+                                             },
+    "corpus/public/examples/wasm/call.wasm":  "getAnswerPlus1",
+    "corpus/public/examples/wasm/recursion.wasm":  {
+                                                       "export":  "factorial",
+                                                       "args":  [
+                                                                    5
+                                                                ]
+                                                   },
+    "corpus/public/examples/wasm/memory-basics.wasm":  {
+                                                           "export":  "wasm_size",
+                                                           "args":  [
+
+                                                                    ]
+                                                       }
+}
+

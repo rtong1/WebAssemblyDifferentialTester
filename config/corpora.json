@@ -1,0 +1,98 @@
+{
+  "corpora": [
+    {
+      "id": "seed_basic",
+      "category": "seed",
+      "description": "Small handwritten success and trap modules.",
+      "wasm_dir": "corpus/seeds/basic/wasm"
+    },
+    {
+      "id": "byte_mutation_safe",
+      "category": "generated",
+      "description": "Tail-biased byte mutations of seed modules.",
+      "wasm_dir": "corpus/generated/byte_mutation/safe"
+    },
+    {
+      "id": "byte_mutation_aggressive",
+      "category": "generated",
+      "description": "More destructive byte mutations of seed modules.",
+      "wasm_dir": "corpus/generated/byte_mutation/aggressive"
+    },
+    {
+      "id": "compiler_generated",
+      "category": "generated",
+      "description": "Small C/LLVM-generated Wasm modules.",
+      "wasm_dir": "corpus/generated/compiler/wasm"
+    },
+    {
+      "id": "wat_mutation",
+      "category": "generated",
+      "description": "Structure-preserving WAT-level mutations.",
+      "wasm_dir": "corpus/generated/wat_mutation/wasm",
+      "manifest": "corpus/generated/wat_mutation/manifest.json"
+    },
+    {
+      "id": "section_mutation",
+      "category": "generated",
+      "description": "Section-aware structural mutations.",
+      "wasm_dir": "corpus/generated/section_mutation/wasm",
+      "manifest": "corpus/generated/section_mutation/manifest.json"
+    },
+    {
+      "id": "public_examples",
+      "category": "public",
+      "description": "Small public/example Wasm modules.",
+      "wasm_dir": "corpus/public/examples/wasm",
+      "manifest": "corpus/public/examples/manifest.json"
+    },
+    {
+      "id": "feature_smoke",
+      "category": "targeted",
+      "description": "Self-written feature smoke tests.",
+      "wasm_dir": "corpus/targeted/feature_smoke/wasm",
+      "manifest": "corpus/targeted/feature_smoke/manifest.json"
+    },
+    {
+      "id": "numeric_edge_cases",
+      "category": "targeted",
+      "description": "Floating-point and integer edge cases.",
+      "wasm_dir": "corpus/targeted/numeric_edge_cases/wasm",
+      "manifest": "corpus/targeted/numeric_edge_cases/manifest.json"
+    },
+    {
+      "id": "boundary_sweep",
+      "category": "targeted",
+      "description": "NaN payload and conversion boundary sweeps.",
+      "wasm_dir": "corpus/targeted/boundary_sweep/wasm",
+      "manifest": "corpus/targeted/boundary_sweep/manifest.json"
+    },
+    {
+      "id": "known_bug_replay",
+      "category": "replay",
+      "description": "Synthetic and known-bug replay modules.",
+      "wasm_dir": "corpus/replay/known_bugs/wasm",
+      "manifest": "corpus/replay/known_bugs/manifest.json"
+    },
+    {
+      "id": "validator_stress",
+      "category": "targeted",
+      "description": "Dead-code and validation/frontend stress modules.",
+      "wasm_dir": "corpus/targeted/validator_stress/wasm",
+      "manifest": "corpus/targeted/validator_stress/manifest.json"
+    },
+    {
+      "id": "wasm_smith",
+      "category": "fuzz",
+      "description": "wasm-tools smith modules with callable function exports.",
+      "wasm_dir": "corpus/fuzz/wasm_smith/wasm",
+      "manifest": "corpus/fuzz/wasm_smith/manifest.json"
+    },
+    {
+      "id": "wasm_smith_no_entry",
+      "category": "fuzz",
+      "description": "Generated wasm-smith modules without callable exports; kept for future compile-only testing.",
+      "wasm_dir": "corpus/fuzz/wasm_smith/no_entry_wasm",
+      "active": false
+    }
+  ]
+}

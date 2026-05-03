@@ -1,0 +1,45 @@
+{
+    "corpus/generated/wat_mutation/wasm/add.mut000.wasm":  {
+                                                               "export":  "add",
+                                                               "args":  [
+                                                                            1,
+                                                                            2
+                                                                        ]
+                                                           },
+    "corpus/generated/wat_mutation/wasm/add.mut001.wasm":  {
+                                                               "export":  "add",
+                                                               "args":  [
+                                                                            1,
+                                                                            2
+                                                                        ]
+                                                           },
+    "corpus/generated/wat_mutation/wasm/add.mut002.wasm":  {
+                                                               "export":  "add",
+                                                               "args":  [
+                                                                            1,
+                                                                            2
+                                                                        ]
+                                                           },
+    "corpus/generated/wat_mutation/wasm/call.mut000.wasm":  "getAnswerPlus1",
+    "corpus/generated/wat_mutation/wasm/call.mut001.wasm":  "getAnswerPlus1",
+    "corpus/generated/wat_mutation/wasm/call.mut002.wasm":  "getAnswerPlus1",
+    "corpus/generated/wat_mutation/wasm/recursion.mut000.wasm":  {
+                                                                     "export":  "factorial",
+                                                                     "args":  [
+                                                                                  5
+                                                                              ]
+                                                                 },
+    "corpus/generated/wat_mutation/wasm/recursion.mut001.wasm":  {
+                                                                     "export":  "factorial",
+                                                                     "args":  [
+                                                                                  5
+                                                                              ]
+                                                                 },
+    "corpus/generated/wat_mutation/wasm/recursion.mut002.wasm":  {
+                                                                     "export":  "factorial",
+                                                                     "args":  [
+                                                                                  5
+                                                                              ]
+                                                                 }
+}
+

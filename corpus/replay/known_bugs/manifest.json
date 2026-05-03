@@ -1,0 +1,57 @@
+{
+    "corpus/replay/known_bugs/wasm/synthetic_nan_canonicalization_mismatch.wasm":  {
+                                                                                       "export":  "fmin_nan",
+                                                                                       "args":  [
+
+                                                                                                ]
+                                                                                   },
+    "corpus/replay/known_bugs/wasm/synthetic_nan_canonicalization_mismatch_padded.wasm":  {
+                                                                                              "export":  "fmin_nan",
+                                                                                              "args":  [
+
+                                                                                                       ]
+                                                                                          },
+    "corpus/replay/known_bugs/wasm/synthetic_oom_attempt.wasm":  {
+                                                                     "export":  "try_oom",
+                                                                     "args":  [
+
+                                                                              ]
+                                                                 },
+    "corpus/replay/known_bugs/wasm/i32_trunc_sat_f32.wasm":  {
+                                                                 "export":  "sat_inf",
+                                                                 "args":  [
+
+                                                                          ]
+                                                             },
+    "corpus/replay/known_bugs/wasm/memory_fill_copy.wasm":  {
+                                                                "export":  "fill_and_load",
+                                                                "args":  [
+
+                                                                         ]
+                                                            },
+    "corpus/replay/known_bugs/wasm/sign_extension.wasm":  {
+                                                              "export":  "ext8_neg",
+                                                              "args":  [
+
+                                                                       ]
+                                                          },
+    "corpus/replay/known_bugs/wasm/ref_null_extern.wasm":  {
+                                                               "export":  "null_is_null",
+                                                               "args":  [
+
+                                                                        ]
+                                                           },
+    "corpus/replay/known_bugs/wasm/f32_demote_f64.wasm":  {
+                                                              "export":  "demote_inf",
+                                                              "args":  [
+
+                                                                       ]
+                                                          },
+    "corpus/replay/known_bugs/wasm/table_grow_fill.wasm":  {
+                                                               "export":  "grow_one",
+                                                               "args":  [
+
+                                                                        ]
+                                                           }
+}
+

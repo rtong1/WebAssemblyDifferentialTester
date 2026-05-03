@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# macOS
+.DS_Store
+
+# Outputs
+results/*
+!results/campaign.jsonl
+!results/summary.json
+!results/metrics.md
+!results/mismatches.json
+!results/statistical_report.md
+!results/stats.json
+!results/dashboard.html
+!results/official_spec_core/
+results/official_spec_core/*
+!results/official_spec_core/summary.json
+!results/official_spec_core/metrics.md
+!results/wasmer_issue_verification/
+results/wasmer_issue_verification/*
+!results/wasmer_issue_verification/summary.json
+!results/wasmer_issue_verification/verification.md
+repros/*
+!repros/wasmer_c2feb20dc5567dc1/
+!repros/wasmer_c2feb20dc5567dc1/ISSUE.md
+!repros/wasmer_c2feb20dc5567dc1/minimal.wat
+!repros/wasmer_c2feb20dc5567dc1/minimal.wasm
+third_party/
+
+# test artifacts
+*.txt
+
+# Local-only LaTeX report (kept on disk, not tracked)
+report/

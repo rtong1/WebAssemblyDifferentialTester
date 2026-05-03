@@ -1,0 +1,13 @@
+{
+  "corpus/targeted/feature_smoke/wasm/control_flow.wasm": {"export": "fib_iter",      "args": [10]},
+  "corpus/targeted/feature_smoke/wasm/float_ops.wasm":    {"export": "f32_arith",     "args": [3.0, 2.0]},
+  "corpus/targeted/feature_smoke/wasm/globals.wasm":      {"export": "inc",            "args": []},
+  "corpus/targeted/feature_smoke/wasm/i32_trunc.wasm":    {"export": "trunc_f32_pos",  "args": []},
+  "corpus/targeted/feature_smoke/wasm/i64_ops.wasm":      {"export": "i64_large",      "args": []},
+  "corpus/targeted/feature_smoke/wasm/indirect_call.wasm":{"export": "call_indirect",  "args": [0, 7]},
+  "corpus/targeted/feature_smoke/wasm/int_bitops.wasm":   {"export": "i32_popcnt",     "args": [255]},
+  "corpus/targeted/feature_smoke/wasm/memory_grow.wasm":  {"export": "store_load",     "args": [12345]},
+  "corpus/targeted/feature_smoke/wasm/multi_value.wasm":  {"export": "first_of_swap",  "args": [10, 20]},
+  "corpus/targeted/feature_smoke/wasm/neg_zero.wasm":     {"export": "neg_zero_eq",    "args": []}
+}
+

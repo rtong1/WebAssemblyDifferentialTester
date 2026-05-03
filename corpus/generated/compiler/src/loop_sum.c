@@ -1,0 +1,8 @@
+__attribute__((export_name("entry")))
+int entry() {
+    int sum = 0;
+    for (int i = 1; i <= 5; i++) {
+        sum += i;
+    }
+    return sum;
+}

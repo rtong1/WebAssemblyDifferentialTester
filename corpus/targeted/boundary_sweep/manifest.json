@@ -1,0 +1,1363 @@
+{
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i32_zero.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i32_neg_zero.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i32_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i32_neg_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i32_qnan_default.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i32_qnan_payload_low.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i32_qnan_payload_mid.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i32_qnan_payload_high.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i32_neg_qnan.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i32_snan.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i32_i32_max_f32.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i32_i32_max_plus_one.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i32_i32_min_f32.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i32_i32_min_minus_ulp.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i32_denorm_min_pos.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i32_denorm_max_pos.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i32_normal_min_pos.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i32_near_one.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_u_to_i32_zero.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_u_to_i32_neg_zero.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_u_to_i32_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_u_to_i32_neg_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_u_to_i32_qnan_default.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_u_to_i32_qnan_payload_low.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_u_to_i32_qnan_payload_mid.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_u_to_i32_qnan_payload_high.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_u_to_i32_neg_qnan.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_u_to_i32_snan.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_u_to_i32_i32_max_f32.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_u_to_i32_i32_max_plus_one.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_u_to_i32_i32_min_f32.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_u_to_i32_i32_min_minus_ulp.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_u_to_i32_denorm_min_pos.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_u_to_i32_denorm_max_pos.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_u_to_i32_normal_min_pos.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_u_to_i32_near_one.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_s_to_i32_zero.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_s_to_i32_neg_zero.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_s_to_i32_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_s_to_i32_neg_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_s_to_i32_qnan_default.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_s_to_i32_qnan_payload.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_s_to_i32_neg_qnan.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_s_to_i32_snan.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_s_to_i32_i64_max_f64.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_s_to_i32_i64_max_plus_one.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_s_to_i32_i64_min_f64.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_u_to_i32_zero.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_u_to_i32_neg_zero.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_u_to_i32_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_u_to_i32_neg_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_u_to_i32_qnan_default.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_u_to_i32_qnan_payload.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_u_to_i32_neg_qnan.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_u_to_i32_snan.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_u_to_i32_i64_max_f64.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_u_to_i32_i64_max_plus_one.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_u_to_i32_i64_min_f64.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i64_zero.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i64_neg_zero.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i64_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i64_neg_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i64_qnan_default.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i64_qnan_payload_low.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i64_qnan_payload_mid.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i64_qnan_payload_high.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i64_neg_qnan.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i64_snan.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i64_i32_max_f32.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i64_i32_max_plus_one.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i64_i32_min_f32.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i64_i32_min_minus_ulp.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i64_denorm_min_pos.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i64_denorm_max_pos.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i64_normal_min_pos.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f32_s_to_i64_near_one.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_s_to_i64_zero.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_s_to_i64_neg_zero.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_s_to_i64_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_s_to_i64_neg_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_s_to_i64_qnan_default.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_s_to_i64_qnan_payload.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_s_to_i64_neg_qnan.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_s_to_i64_snan.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_s_to_i64_i64_max_f64.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_s_to_i64_i64_max_plus_one.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/sat_trunc_sat_f64_s_to_i64_i64_min_f64.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_add_nan_0x100000_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_sub_nan_0x100000_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_mul_nan_0x100000_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_div_nan_0x100000_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_min_nan_0x100000_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_max_nan_0x100000_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_copysign_nan_0x100000_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_add_nan_0x100000_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_sub_nan_0x100000_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_mul_nan_0x100000_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_div_nan_0x100000_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_min_nan_0x100000_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_max_nan_0x100000_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_copysign_nan_0x100000_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_add_nan_0x100000_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_sub_nan_0x100000_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_mul_nan_0x100000_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_div_nan_0x100000_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_min_nan_0x100000_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_max_nan_0x100000_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_copysign_nan_0x100000_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_add_nan_0x100000_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_sub_nan_0x100000_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_mul_nan_0x100000_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_div_nan_0x100000_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_min_nan_0x100000_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_max_nan_0x100000_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_copysign_nan_0x100000_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_add_nan_0x100000_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_sub_nan_0x100000_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_mul_nan_0x100000_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_div_nan_0x100000_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_min_nan_0x100000_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_max_nan_0x100000_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_copysign_nan_0x100000_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_add_nan_0x200000_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_sub_nan_0x200000_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_mul_nan_0x200000_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_div_nan_0x200000_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_min_nan_0x200000_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_max_nan_0x200000_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_copysign_nan_0x200000_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_add_nan_0x200000_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_sub_nan_0x200000_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_mul_nan_0x200000_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_div_nan_0x200000_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_min_nan_0x200000_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_max_nan_0x200000_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_copysign_nan_0x200000_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_add_nan_0x200000_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_sub_nan_0x200000_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_mul_nan_0x200000_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_div_nan_0x200000_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_min_nan_0x200000_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_max_nan_0x200000_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_copysign_nan_0x200000_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_add_nan_0x200000_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_sub_nan_0x200000_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_mul_nan_0x200000_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_div_nan_0x200000_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_min_nan_0x200000_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_max_nan_0x200000_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_copysign_nan_0x200000_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_add_nan_0x200000_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_sub_nan_0x200000_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_mul_nan_0x200000_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_div_nan_0x200000_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_min_nan_0x200000_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_max_nan_0x200000_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_copysign_nan_0x200000_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_add_nan_0x7fffff_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_sub_nan_0x7fffff_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_mul_nan_0x7fffff_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_div_nan_0x7fffff_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_min_nan_0x7fffff_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_max_nan_0x7fffff_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_copysign_nan_0x7fffff_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_add_nan_0x7fffff_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_sub_nan_0x7fffff_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_mul_nan_0x7fffff_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_div_nan_0x7fffff_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_min_nan_0x7fffff_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_max_nan_0x7fffff_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_copysign_nan_0x7fffff_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_add_nan_0x7fffff_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_sub_nan_0x7fffff_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_mul_nan_0x7fffff_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_div_nan_0x7fffff_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_min_nan_0x7fffff_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_max_nan_0x7fffff_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_copysign_nan_0x7fffff_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_add_nan_0x7fffff_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_sub_nan_0x7fffff_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_mul_nan_0x7fffff_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_div_nan_0x7fffff_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_min_nan_0x7fffff_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_max_nan_0x7fffff_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_copysign_nan_0x7fffff_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_add_nan_0x7fffff_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_sub_nan_0x7fffff_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_mul_nan_0x7fffff_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_div_nan_0x7fffff_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_min_nan_0x7fffff_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_max_nan_0x7fffff_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_copysign_nan_0x7fffff_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_add_negnan_0x200000_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_sub_negnan_0x200000_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_mul_negnan_0x200000_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_div_negnan_0x200000_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_min_negnan_0x200000_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_max_negnan_0x200000_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_copysign_negnan_0x200000_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_add_negnan_0x200000_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_sub_negnan_0x200000_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_mul_negnan_0x200000_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_div_negnan_0x200000_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_min_negnan_0x200000_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_max_negnan_0x200000_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_copysign_negnan_0x200000_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_add_negnan_0x200000_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_sub_negnan_0x200000_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_mul_negnan_0x200000_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_div_negnan_0x200000_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_min_negnan_0x200000_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_max_negnan_0x200000_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_copysign_negnan_0x200000_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_add_negnan_0x200000_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_sub_negnan_0x200000_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_mul_negnan_0x200000_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_div_negnan_0x200000_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_min_negnan_0x200000_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_max_negnan_0x200000_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_copysign_negnan_0x200000_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_add_negnan_0x200000_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_sub_negnan_0x200000_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_mul_negnan_0x200000_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_div_negnan_0x200000_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_min_negnan_0x200000_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_max_negnan_0x200000_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_copysign_negnan_0x200000_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_add_nan_0x1_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_sub_nan_0x1_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_mul_nan_0x1_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_div_nan_0x1_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_min_nan_0x1_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_max_nan_0x1_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_copysign_nan_0x1_other_1p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_add_nan_0x1_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_sub_nan_0x1_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_mul_nan_0x1_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_div_nan_0x1_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_min_nan_0x1_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_max_nan_0x1_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_copysign_nan_0x1_other_0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_add_nan_0x1_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_sub_nan_0x1_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_mul_nan_0x1_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_div_nan_0x1_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_min_nan_0x1_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_max_nan_0x1_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_copysign_nan_0x1_other_neg0p0.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_add_nan_0x1_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_sub_nan_0x1_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_mul_nan_0x1_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_div_nan_0x1_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_min_nan_0x1_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_max_nan_0x1_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_copysign_nan_0x1_other_inf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_add_nan_0x1_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_sub_nan_0x1_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_mul_nan_0x1_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_div_nan_0x1_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_min_nan_0x1_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_max_nan_0x1_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/nanop_f32_copysign_nan_0x1_other_neginf.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/demote_qnan_default.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/demote_qnan_payload.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/demote_neg_qnan.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/demote_snan.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i32"
+  },
+  "corpus/targeted/boundary_sweep/wasm/promote_qnan_default.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/promote_qnan_payload_low.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/promote_qnan_payload_mid.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/promote_qnan_payload_high.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/promote_neg_qnan.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  },
+  "corpus/targeted/boundary_sweep/wasm/promote_snan.wasm": {
+    "export": "f",
+    "args": [],
+    "return_type": "i64"
+  }
+}
+

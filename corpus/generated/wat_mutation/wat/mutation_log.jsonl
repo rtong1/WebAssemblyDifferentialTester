@@ -1,0 +1,9 @@
+{"seed": "add.wat", "output": "add.mut000.wat", "mutation": {"from": "i32.add", "to": "i32.sub"}}
+{"seed": "add.wat", "output": "add.mut001.wat", "mutation": {"from": "i32.add", "to": "i32.sub"}}
+{"seed": "add.wat", "output": "add.mut002.wat", "mutation": {"from": "i32.add", "to": "i32.sub"}}
+{"seed": "call.wat", "output": "call.mut000.wat", "mutation": {"from": "i32.const 1", "to": "i32.const 2"}}
+{"seed": "call.wat", "output": "call.mut001.wat", "mutation": {"from": "i32.const 1", "to": "i32.const 2"}}
+{"seed": "call.wat", "output": "call.mut002.wat", "mutation": {"from": "i32.const 1", "to": "i32.const 2"}}
+{"seed": "recursion.wat", "output": "recursion.mut000.wat", "mutation": {"from": "i32.const 1", "to": "i32.const 2"}}
+{"seed": "recursion.wat", "output": "recursion.mut001.wat", "mutation": {"from": "i32.mul", "to": "i32.add"}}
+{"seed": "recursion.wat", "output": "recursion.mut002.wat", "mutation": {"from": "i32.const 0", "to": "i32.const 1"}}

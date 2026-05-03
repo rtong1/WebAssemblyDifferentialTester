@@ -1,0 +1,1303 @@
+{
+  "corpus/fuzz/wasm_smith/wasm/smith_05001_5e79d0bb325d.wasm": {
+    "export": "~&\u0011",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05007_2d288191d8a9.wasm": {
+    "export": "M",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05008_4d29cb8e9709.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05010_98a3e91e979c.wasm": {
+    "export": "U#ka",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05011_a9cc71a2a513.wasm": {
+    "export": "C~\u0003",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05017_0551f9313025.wasm": {
+    "export": "\u0001N[",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05025_3fda22042749.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05028_27c84ada2c68.wasm": {
+    "export": "Gn",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05031_4cb26c5727b3.wasm": {
+    "export": "9",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05037_15a47263cc1f.wasm": {
+    "export": "4w",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05038_49453e98227a.wasm": {
+    "export": "a",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05039_86e99dbbab87.wasm": {
+    "export": "DP\b",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05040_388b3812c370.wasm": {
+    "export": "!",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05042_faa051f9881b.wasm": {
+    "export": "\u07fe",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05043_6cf5c5ddcb5b.wasm": {
+    "export": "\u0570",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05048_0624384c1bb2.wasm": {
+    "export": "\u0017",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05052_32fd876c62fb.wasm": {
+    "export": "c",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05053_6ea9c68bbaeb.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05054_212bd1f569d1.wasm": {
+    "export": "O",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05057_6731dfd9a173.wasm": {
+    "export": "9",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05058_5d2cbf63618b.wasm": {
+    "export": "C",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05067_0f08232dd924.wasm": {
+    "export": "z)qI\u001b;:",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05068_448b96075577.wasm": {
+    "export": "\u0018",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05071_58df9d580196.wasm": {
+    "export": "w",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05074_f2e0b744f8e2.wasm": {
+    "export": "7",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05077_cdf91fef47d7.wasm": {
+    "export": "\b",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05084_1760b3d7759c.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05086_5f265f48e099.wasm": {
+    "export": "o",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05087_bc72245e5aff.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05089_076f9e387d44.wasm": {
+    "export": "\u0017SE,2V",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05090_b000799a2c65.wasm": {
+    "export": "\u001f>",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05091_f99bb682c3ff.wasm": {
+    "export": "m6s",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05092_b92e80ee4d7e.wasm": {
+    "export": ";\u0003p+",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05093_aa4630886f28.wasm": {
+    "export": "L",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05094_4138bf5f6ad7.wasm": {
+    "export": "\u000e",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05095_57f6132dffd8.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05096_33fea7851206.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05097_f53399c1ded2.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05101_57327dd52782.wasm": {
+    "export": "\u001f",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05102_5a0c7109ef87.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05106_47d3e94b7c9d.wasm": {
+    "export": " kl",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05107_c58038597093.wasm": {
+    "export": "s\u007f88",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05109_d8d8639940f2.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05113_8faea68469c1.wasm": {
+    "export": "o,\u0003",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05115_4164d2e9d991.wasm": {
+    "export": "R\b",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05117_6aa0ef21c0b7.wasm": {
+    "export": "A\u0003\u0011",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05121_919125c361f9.wasm": {
+    "export": "S",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05130_9dc36e3249be.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05134_e7a006b6e087.wasm": {
+    "export": "p",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05136_3610899cccab.wasm": {
+    "export": "v",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05141_fb23f107e16e.wasm": {
+    "export": "M#",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05144_f0a0c6a98e87.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05146_253ca57925e3.wasm": {
+    "export": "B",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05149_035dcd97e8a6.wasm": {
+    "export": ".,L",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05150_b2aba499ad29.wasm": {
+    "export": "fD",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05152_6ec11860cd98.wasm": {
+    "export": "Et\\\u0011",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05153_5db653e4c016.wasm": {
+    "export": "Y\u02f1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05154_f8a2453e0062.wasm": {
+    "export": "]\u0017",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05155_7af1fc76927b.wasm": {
+    "export": ".",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05174_54033954cb03.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05175_48598848b498.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05181_a89fb15e7ec4.wasm": {
+    "export": "\u000f",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05186_051cc7719de3.wasm": {
+    "export": "v",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05188_bdc2d7d07a90.wasm": {
+    "export": "-",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05189_1090b56f1265.wasm": {
+    "export": "\u001aNY",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05196_803384e568a1.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05197_05dbdc68d7cd.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05198_fb03b643e228.wasm": {
+    "export": "\u000f+",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05202_24a5970a6b2a.wasm": {
+    "export": "Q",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05205_71a7c2a914a7.wasm": {
+    "export": "&",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05206_818f16d3f117.wasm": {
+    "export": "\u0011",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05208_64409142b2ba.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05212_144c37fd5ee7.wasm": {
+    "export": "\u0005",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05214_d7a96a1e6594.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05217_e48e0e15c658.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05218_d77de899ad85.wasm": {
+    "export": "\u0016b",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05219_637420c707c5.wasm": {
+    "export": "\u0001",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05221_4688e1bf1a72.wasm": {
+    "export": "\u0017J",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05222_176030dfec4a.wasm": {
+    "export": "yH",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05223_a7bd274da5b3.wasm": {
+    "export": "}",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05226_554394f992bc.wasm": {
+    "export": ".",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05233_7f9f2a434c6a.wasm": {
+    "export": "\u0012",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05235_b183270ce350.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05236_3aa8f6655338.wasm": {
+    "export": "\u0002\u03a0W",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05238_30b89eab88a1.wasm": {
+    "export": "N",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05242_e54c29495a97.wasm": {
+    "export": ")",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05249_c09e6f845b8d.wasm": {
+    "export": "\u0793",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05253_d775cd7e2f20.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05260_6a61ac8dea88.wasm": {
+    "export": "\u000f",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05261_b854b14d5344.wasm": {
+    "export": "]",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05263_a2ebb3aad1b6.wasm": {
+    "export": "r",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05265_4768ca57a451.wasm": {
+    "export": "'",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05266_8299e3862ba9.wasm": {
+    "export": "n",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05270_f95ca3a8de3f.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05279_3b0bf9aff93f.wasm": {
+    "export": "<",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05280_04ce7ad23bbd.wasm": {
+    "export": "fV",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05295_1ce4c44f36e8.wasm": {
+    "export": "\u001a",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05296_419a85d5fea7.wasm": {
+    "export": "@",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05298_8bbcd34c8271.wasm": {
+    "export": "%",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05301_bfcfc8c16f35.wasm": {
+    "export": "qc\u0010\u0004}.kR",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05304_e1a738e21545.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05312_d4da2235356e.wasm": {
+    "export": "m",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05313_d57d14953b13.wasm": {
+    "export": "E\u0016",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05315_4c49c04bd14c.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05317_1b91eaa9b828.wasm": {
+    "export": "\u007f",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05319_682f5c9dd8e4.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05327_95c6ec5685f7.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05332_570c5700b393.wasm": {
+    "export": "69W\u07af",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05333_c1a4d340c209.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05334_efca61043f88.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05335_5b6c8c1d5357.wasm": {
+    "export": "h",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05336_1fdedc94a4ff.wasm": {
+    "export": "\t",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05337_cb9ac701824c.wasm": {
+    "export": "Sr8g=;",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05338_85a1eeae64c6.wasm": {
+    "export": "<",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05339_1e7ddf7a6827.wasm": {
+    "export": "C",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05349_4550f886daab.wasm": {
+    "export": "\u0018$m",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05354_1297920ee1ab.wasm": {
+    "export": "*d",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05358_5b39f3ce126f.wasm": {
+    "export": "m",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05363_2331fd5087a7.wasm": {
+    "export": "g6",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05367_40617281c632.wasm": {
+    "export": "j\u000f",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05368_e143d907b3f7.wasm": {
+    "export": "W",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05374_3e3a9704de0b.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05379_3b292816806f.wasm": {
+    "export": "i",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05380_b8ed7414610d.wasm": {
+    "export": "m",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05381_cd2d3f9008e1.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05382_735959d1ad6e.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05384_8a0224d5ac9e.wasm": {
+    "export": "\u02fa\u0002",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05385_95eed8e78da4.wasm": {
+    "export": "5UJ",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05386_8e2081009f96.wasm": {
+    "export": "\u0017\u0010M",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05388_d189b5fd82ac.wasm": {
+    "export": "Jo\u001a",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05389_d41dd2658d56.wasm": {
+    "export": "A",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05390_6afa59a073e4.wasm": {
+    "export": "\u007f",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05391_bfce90658373.wasm": {
+    "export": "l",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05398_f04f1a4545d1.wasm": {
+    "export": "Z7\u0017",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05405_ffa5908c388d.wasm": {
+    "export": "@",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05407_17c1f91571b3.wasm": {
+    "export": "Wn",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05408_37a78e86a688.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05410_31c7995a017c.wasm": {
+    "export": "[",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05416_ae98353db041.wasm": {
+    "export": "[\u0014\u0001\u0010",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05417_5eb6f3ea6737.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05418_f686cc922ef5.wasm": {
+    "export": "^",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05422_a302f06bf2f6.wasm": {
+    "export": "84",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05424_a446e42b7d00.wasm": {
+    "export": "g",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05430_f7ac16d523dd.wasm": {
+    "export": "\te",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05431_d6ca4c6146c3.wasm": {
+    "export": "V",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05432_110692559653.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05433_6429433a11b1.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05434_526d241abefc.wasm": {
+    "export": "\t\b\u007f}\u17ea",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05435_f6dff116a4f5.wasm": {
+    "export": "pa6",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05437_d91d9ce2a286.wasm": {
+    "export": "t",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05438_34bbd84d107e.wasm": {
+    "export": "qe\u0014",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05439_eb29c970b5bd.wasm": {
+    "export": "i+yX",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05440_615620e64ba8.wasm": {
+    "export": "Wz,",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05448_7f7d77878daa.wasm": {
+    "export": "\u000f",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05449_e8acc2b68b7c.wasm": {
+    "export": "W;",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05451_b938e9967706.wasm": {
+    "export": "C",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05455_13eed0364e11.wasm": {
+    "export": "[L",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05457_cec218ff2eca.wasm": {
+    "export": "\u007f)Ej\u0b2c\u0013\u0007",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05458_9117e06abca5.wasm": {
+    "export": "\u0007",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05459_710c7c374241.wasm": {
+    "export": "~6a",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05461_48f9b5161fed.wasm": {
+    "export": "\u0006`K\u06e4",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05464_8a18c854df40.wasm": {
+    "export": "C",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05467_766110affd8e.wasm": {
+    "export": "+",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05469_cec043e27275.wasm": {
+    "export": "!2",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05470_6c7bbe716935.wasm": {
+    "export": "8",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05472_7a473460a7a5.wasm": {
+    "export": "f1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05479_0fc32aaa32c3.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05481_221f3a40d5f6.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05490_03abe8c9e3d0.wasm": {
+    "export": "\u0002",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05494_f81bb699790a.wasm": {
+    "export": "dp\u0011",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05497_f1bd8a960b7e.wasm": {
+    "export": "q",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05499_f7e28878e418.wasm": {
+    "export": "6",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05500_be7376e0112b.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05502_98ea12488f22.wasm": {
+    "export": "m",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05505_0483bae8f88a.wasm": {
+    "export": "4\u0019",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05507_59c8a680c07b.wasm": {
+    "export": ">\u0004",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05510_41444faa6e99.wasm": {
+    "export": "\u0017|",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05512_29f83b7b27f1.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05516_005dbffc2edb.wasm": {
+    "export": "@",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05522_77286bcee647.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05526_eb5b80623539.wasm": {
+    "export": "q,+\u0006",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05527_a756cac63d80.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05530_6d2daef56aa4.wasm": {
+    "export": "h",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05535_4b384e2cde52.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05545_7ddd133e40d5.wasm": {
+    "export": "l",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05546_d093f01ac7a8.wasm": {
+    "export": "t",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05548_d079b2ea21d0.wasm": {
+    "export": "^",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05554_ff5e29be3598.wasm": {
+    "export": "0w\u0004",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05556_a95fb394b92f.wasm": {
+    "export": "Dd",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05557_0a00d57a53f5.wasm": {
+    "export": ":",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05560_5ce60270627f.wasm": {
+    "export": "I\u0014",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05561_dc2cab098d1c.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05562_dcd814f0db1f.wasm": {
+    "export": "g\u073a",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05567_355017d6637e.wasm": {
+    "export": "pq`",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05570_86f4af66321d.wasm": {
+    "export": "/",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05571_dfc8074afa7e.wasm": {
+    "export": "Cg",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05583_c353f74e0ceb.wasm": {
+    "export": "3",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05585_9df305bed61f.wasm": {
+    "export": "vMF4r\u001a",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05586_6f730d609971.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05590_4b755bcc673c.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05592_b9bcbb388e84.wasm": {
+    "export": "~\u0002\u00a3",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05594_3ccb2fc0ff81.wasm": {
+    "export": "\u0017ewG\u071c",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05598_896f9644e313.wasm": {
+    "export": "I\u61d1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05600_fbb117963d44.wasm": {
+    "export": "U",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05606_3b364d159da2.wasm": {
+    "export": "\u0013",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05611_3697cd354f3f.wasm": {
+    "export": "\u0007",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05614_a9ead33cb0df.wasm": {
+    "export": "=",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05615_74f439b0f6de.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05617_f8ee737a9cdf.wasm": {
+    "export": "\u0003o\u0014",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05619_05df9084eb9e.wasm": {
+    "export": "\t",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05620_a1c79ec7d043.wasm": {
+    "export": "\u0010LM",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05626_2538a636d13f.wasm": {
+    "export": "T",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05633_98ec7a67ee58.wasm": {
+    "export": "\u0017",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05635_1344de7499d7.wasm": {
+    "export": "@\u0015}",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05641_2c8e723a575d.wasm": {
+    "export": "D",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05656_028a7c342ef3.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05657_69af66f4c3bf.wasm": {
+    "export": "j_",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05659_c5182d618ca2.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05671_9aa9fa57d538.wasm": {
+    "export": "\u0004\u0001o",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05672_b90d4d5d82d1.wasm": {
+    "export": "]",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05675_a80f173f9ea8.wasm": {
+    "export": "\u0004f",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05676_82736bc570bf.wasm": {
+    "export": "\u001f9c&\u0001",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05678_f23f0afaf48e.wasm": {
+    "export": "\u0011",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05679_87bebc532248.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05681_01b0ef09458c.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05682_faa13082a1f8.wasm": {
+    "export": "Q",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05684_f81dcd02a2eb.wasm": {
+    "export": "\u0696U5p",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05685_3db266f37f1f.wasm": {
+    "export": "2",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05688_977c4500b0d3.wasm": {
+    "export": "j",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05689_b7701a01d113.wasm": {
+    "export": "Rw",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05691_c044c30313f0.wasm": {
+    "export": "iy\u0011",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05694_7dc5185f69c3.wasm": {
+    "export": "'",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05697_a74d8f2aa3af.wasm": {
+    "export": "\u000f",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05699_f253900289f6.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05704_f0901f2bffd3.wasm": {
+    "export": "\u0018RI\u0014D",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05706_64a8c3e22fc6.wasm": {
+    "export": "\u0018",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05707_117238627c07.wasm": {
+    "export": "_\u0004",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05711_108bb4d5d225.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05714_a513d6d5d026.wasm": {
+    "export": "prS!",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05715_0818e7ef8d07.wasm": {
+    "export": ":",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05719_9afdccd3466b.wasm": {
+    "export": "\u0016",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05722_c07779699110.wasm": {
+    "export": "\u1ef2",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05725_b3b5d0e576e2.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05726_93604bfd9fd4.wasm": {
+    "export": "\u0013",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05728_869f3ff1b221.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05731_8ecc6eac2323.wasm": {
+    "export": "\u0004)",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05734_078541ec0380.wasm": {
+    "export": "\u001ax(",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05736_c464be970f65.wasm": {
+    "export": "l>x",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05738_19633a52e356.wasm": {
+    "export": "=y\u007f2",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05739_1694e9542b99.wasm": {
+    "export": "'",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05743_587a2b2a989a.wasm": {
+    "export": "`",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05744_4bbade4a2d18.wasm": {
+    "export": "3",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05749_167b7b375c02.wasm": {
+    "export": "D\u00ee",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05751_9d0ffd485bd9.wasm": {
+    "export": "}",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05754_dd203d88ecc8.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05756_97b40364776c.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05757_749894d06a07.wasm": {
+    "export": "EGj",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05758_e15b2d807f66.wasm": {
+    "export": "2QU",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05759_1a3e64480919.wasm": {
+    "export": "I",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05764_e01c7d54d1fa.wasm": {
+    "export": "U(",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05765_52ec1f3270b6.wasm": {
+    "export": "Q",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05766_f38b83aa50d9.wasm": {
+    "export": "B",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05767_e2792d5a4427.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05768_3144e1bf07a4.wasm": {
+    "export": "Iz",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05769_1d6932f97ddb.wasm": {
+    "export": "R!\u0015\uece0e",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05780_5d808b117852.wasm": {
+    "export": "h\u0005\t`-p",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05784_ef19d1661ab3.wasm": {
+    "export": ":",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05794_24ab06a52d7f.wasm": {
+    "export": ".",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05798_4a58e0a8c8e7.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05799_9725c881ba76.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05806_b0b748237f65.wasm": {
+    "export": "l",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05808_86e32fe04f4a.wasm": {
+    "export": "\u0742R",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05810_7a9105bc255f.wasm": {
+    "export": "G\u0012",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05825_f6c696787622.wasm": {
+    "export": "#J\u0007\t",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05827_494d806719f0.wasm": {
+    "export": "W",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05829_754eda1700ae.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05830_458ca0e5d60f.wasm": {
+    "export": "G\u0012",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05831_8e3134321a72.wasm": {
+    "export": "t",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05833_adc71deb3ea7.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05835_af783c378f57.wasm": {
+    "export": ";j",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05840_4b3561020cc0.wasm": {
+    "export": "~/A",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05852_2c7b6a299fea.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05854_82c65bbe1408.wasm": {
+    "export": "[!.",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05857_1f55a793d418.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05864_e597fa6cbec8.wasm": {
+    "export": "\u0010",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05866_c1d663f63964.wasm": {
+    "export": "\\]",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05873_d8ff4b4c01cd.wasm": {
+    "export": "\u0018",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05874_e758a91490d1.wasm": {
+    "export": "Fa",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05875_7d737e2f0434.wasm": {
+    "export": "y",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05880_1b33e5f9ea33.wasm": {
+    "export": "\u00c8[",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05883_0b2572db72cd.wasm": {
+    "export": "u^",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05885_e0ef32bc7af5.wasm": {
+    "export": "c",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05904_4a5bb4b3261e.wasm": {
+    "export": "CD",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05905_579c89a3ccae.wasm": {
+    "export": "H",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05911_19896ef0cf6b.wasm": {
+    "export": "}\u000f",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05918_0eec0f544066.wasm": {
+    "export": "5k",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05919_88247e2bd7f0.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05922_22e3d9fb72c3.wasm": {
+    "export": "\u0011z.R",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05926_7fd3d6e49298.wasm": {
+    "export": "b",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05928_fafd94462fdc.wasm": {
+    "export": "qF",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05940_06b5b05518b0.wasm": {
+    "export": "QCHo2l\u0016",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05941_b7f4bee3c184.wasm": {
+    "export": "h",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05942_ce27ec69332b.wasm": {
+    "export": "8 ",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05944_e66a2d72d459.wasm": {
+    "export": "!",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05948_b02708bea626.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05949_200f4282567a.wasm": {
+    "export": "g}",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05953_a54329189635.wasm": {
+    "export": "qh\u001a",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05954_2432fd1107b4.wasm": {
+    "export": "2",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05958_c0e8eebda27a.wasm": {
+    "export": "Op",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05959_b4924d5d32d7.wasm": {
+    "export": "\u000fa[\u0004\u0019-",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05962_07bfba70e447.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05963_2c371e53d9b4.wasm": {
+    "export": ">",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05964_dfcf78032d4a.wasm": {
+    "export": "Y%e",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05966_9e236e82a59e.wasm": {
+    "export": "2",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05967_a5ba96f6aead.wasm": {
+    "export": "\u038b/",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05969_745cdf7a2dde.wasm": {
+    "export": ";",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05970_04665435b125.wasm": {
+    "export": "1",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05971_f3e454041bff.wasm": {
+    "export": "\\",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05975_7ac54fe396e3.wasm": {
+    "export": "/I",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05982_3a98de6d25b5.wasm": {
+    "export": "e",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05986_f7e79d4ca263.wasm": {
+    "export": "P",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05987_2d9b9b10a82b.wasm": {
+    "export": "u",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05990_33100c8068f3.wasm": {
+    "export": "e",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05992_fc7f2327b648.wasm": {
+    "export": "T",
+    "args": []
+  },
+  "corpus/fuzz/wasm_smith/wasm/smith_05993_53f173afbed1.wasm": {
+    "export": "\u0015n",
+    "args": []
+  }
+}
+

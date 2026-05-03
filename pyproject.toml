@@ -1,0 +1,12 @@
+[project]
+name = "wasm-differential-tester"
+version = "0.1.0"
+description = "Differential testing harness for comparing WebAssembly runtime behavior."
+requires-python = ">=3.10"
+dependencies = [
+  "playwright>=1.52",
+  "wasmtime>=42",
+]
+
+[tool.pytest.ini_options]
+testpaths = []

@@ -1,0 +1,851 @@
+{
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i32_i32_p0_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i32_i32_p0_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i32_i32_p1_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i32_i32_p1_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i32_i32_p2_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i32_i32_p2_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i32_i32_p3_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i32_i32_p3_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i32_i64_p0_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i32_i64_p0_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i32_i64_p1_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i32_i64_p1_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i32_i64_p2_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i32_i64_p2_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i32_i64_p3_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i32_i64_p3_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i32_f32_p0_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i32_f32_p0_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i32_f32_p1_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i32_f32_p1_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i32_f32_p2_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i32_f32_p2_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i32_f32_p3_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i32_f32_p3_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i32_f64_p0_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i32_f64_p0_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i32_f64_p1_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i32_f64_p1_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i32_f64_p2_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i32_f64_p2_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i32_f64_p3_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i32_f64_p3_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i64_i32_p0_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i64_i32_p0_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i64_i32_p1_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i64_i32_p1_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i64_i32_p2_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i64_i32_p2_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i64_i32_p3_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i64_i32_p3_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i64_i64_p0_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i64_i64_p0_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i64_i64_p1_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i64_i64_p1_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i64_i64_p2_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i64_i64_p2_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i64_i64_p3_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i64_i64_p3_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i64_f32_p0_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i64_f32_p0_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i64_f32_p1_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i64_f32_p1_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i64_f32_p2_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i64_f32_p2_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i64_f32_p3_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i64_f32_p3_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i64_f64_p0_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i64_f64_p0_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i64_f64_p1_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i64_f64_p1_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i64_f64_p2_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i64_f64_p2_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i64_f64_p3_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_i64_f64_p3_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f32_i32_p0_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f32_i32_p0_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f32_i32_p1_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f32_i32_p1_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f32_i32_p2_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f32_i32_p2_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f32_i32_p3_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f32_i32_p3_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f32_i64_p0_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f32_i64_p0_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f32_i64_p1_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f32_i64_p1_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f32_i64_p2_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f32_i64_p2_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f32_i64_p3_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f32_i64_p3_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f32_f32_p0_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f32_f32_p0_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f32_f32_p1_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f32_f32_p1_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f32_f32_p2_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f32_f32_p2_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f32_f32_p3_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f32_f32_p3_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f32_f64_p0_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f32_f64_p0_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f32_f64_p1_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f32_f64_p1_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f32_f64_p2_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f32_f64_p2_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f32_f64_p3_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f32_f64_p3_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f64_i32_p0_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f64_i32_p0_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f64_i32_p1_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f64_i32_p1_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f64_i32_p2_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f64_i32_p2_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f64_i32_p3_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f64_i32_p3_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f64_i64_p0_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f64_i64_p0_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f64_i64_p1_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f64_i64_p1_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f64_i64_p2_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f64_i64_p2_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f64_i64_p3_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f64_i64_p3_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f64_f32_p0_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f64_f32_p0_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f64_f32_p1_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f64_f32_p1_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f64_f32_p2_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f64_f32_p2_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f64_f32_p3_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f64_f32_p3_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f64_f64_p0_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f64_f64_p0_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f64_f64_p1_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f64_f64_p1_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f64_f64_p2_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f64_f64_p2_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f64_f64_p3_t0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f1_unreach_select_f64_f64_p3_t1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f2_unreach_brif_select_i32_i32_p0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f2_unreach_brif_select_i32_i32_p1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f2_unreach_brif_select_i32_i32_p2.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f2_unreach_brif_select_i32_i32_p3.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f2_unreach_brif_select_i32_i64_p0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f2_unreach_brif_select_i32_i64_p1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f2_unreach_brif_select_i32_i64_p2.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f2_unreach_brif_select_i32_i64_p3.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f2_unreach_brif_select_i32_f32_p0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f2_unreach_brif_select_i32_f32_p1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f2_unreach_brif_select_i32_f32_p2.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f2_unreach_brif_select_i32_f32_p3.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f2_unreach_brif_select_i32_f64_p0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f2_unreach_brif_select_i32_f64_p1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f2_unreach_brif_select_i32_f64_p2.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f2_unreach_brif_select_i32_f64_p3.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f3_block_unreach_i32_i32.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f3_block_unreach_i32_i64.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f3_block_unreach_i32_f32.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f3_block_unreach_i32_f64.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f3_block_unreach_i64_i32.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f3_block_unreach_i64_i64.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f3_block_unreach_i64_f32.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f3_block_unreach_i64_f64.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f3_block_unreach_f32_i32.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f3_block_unreach_f32_i64.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f3_block_unreach_f32_f32.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f3_block_unreach_f32_f64.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f3_block_unreach_f64_i32.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f3_block_unreach_f64_i64.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f3_block_unreach_f64_f32.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f3_block_unreach_f64_f64.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f4_loop_brif_unreach_i32.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f4_loop_brif_unreach_i64.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f4_loop_brif_unreach_f32.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f4_loop_brif_unreach_f64.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f5_if_unreach_i32_t0_e1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f5_if_unreach_i32_t1_e0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f5_if_unreach_i32_t1_e1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f5_if_unreach_i64_t0_e1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f5_if_unreach_i64_t1_e0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f5_if_unreach_i64_t1_e1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f5_if_unreach_f32_t0_e1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f5_if_unreach_f32_t1_e0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f5_if_unreach_f32_t1_e1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f5_if_unreach_f64_t0_e1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f5_if_unreach_f64_t1_e0.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f5_if_unreach_f64_t1_e1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f6_brtable_unreach_i32.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f6_brtable_unreach_i64.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f6_brtable_unreach_f32.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f6_brtable_unreach_f64.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f7_return_dead_i32_select.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f7_return_dead_i32_drop.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f7_return_dead_i32_br.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f7_return_dead_i32_double_unreach.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f7_return_dead_i64_select.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f7_return_dead_i64_drop.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f7_return_dead_i64_br.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f7_return_dead_i64_double_unreach.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f7_return_dead_f32_select.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f7_return_dead_f32_drop.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f7_return_dead_f32_br.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f7_return_dead_f32_double_unreach.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f7_return_dead_f64_select.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f7_return_dead_f64_drop.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f7_return_dead_f64_br.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f7_return_dead_f64_double_unreach.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f8_nested_unreach_i32_d1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f8_nested_unreach_i32_d2.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f8_nested_unreach_i32_d3.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f8_nested_unreach_i32_d4.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f8_nested_unreach_i64_d1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f8_nested_unreach_i64_d2.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f8_nested_unreach_i64_d3.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f8_nested_unreach_i64_d4.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f8_nested_unreach_f32_d1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f8_nested_unreach_f32_d2.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f8_nested_unreach_f32_d3.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f8_nested_unreach_f32_d4.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f8_nested_unreach_f64_d1.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f8_nested_unreach_f64_d2.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f8_nested_unreach_f64_d3.wasm": {
+    "export": "f",
+    "args": []
+  },
+  "corpus/targeted/validator_stress/wasm/f8_nested_unreach_f64_d4.wasm": {
+    "export": "f",
+    "args": []
+  }
+}
+

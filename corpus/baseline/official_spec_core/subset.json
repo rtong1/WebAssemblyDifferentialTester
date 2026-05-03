@@ -1,0 +1,37 @@
+{
+  "name": "official_spec_core_baseline_20",
+  "purpose": "Trusted WebAssembly Core spec baseline for harness calibration.",
+  "upstream": {
+    "repository": "https://github.com/WebAssembly/spec",
+    "commit": "3db6d663b7dc2258818c2eed7e713a0ea2b42bf7",
+    "path": "test/core",
+    "license": "Apache-2.0"
+  },
+  "notes": [
+    "This is not a full conformance run.",
+    "This is not the main bug-discovery corpus.",
+    "The subset is selected for core coverage and compatibility with the local WABT toolchain."
+  ],
+  "files": [
+    "block.wast",
+    "br.wast",
+    "call.wast",
+    "call_indirect.wast",
+    "const.wast",
+    "conversions.wast",
+    "f32.wast",
+    "f64.wast",
+    "i32.wast",
+    "i64.wast",
+    "if.wast",
+    "load.wast",
+    "local_get.wast",
+    "loop.wast",
+    "memory_grow.wast",
+    "memory_size.wast",
+    "memory_trap.wast",
+    "store.wast",
+    "type.wast",
+    "unreachable.wast"
+  ]
+}
